@@ -1,7 +1,7 @@
-Desarrollar una API REST en Spring Boot utilizando java 11 o superior, con las siguientes funcionalidades: 
-a. Sign up usuarios. 
-b. Login usuarios.
-c. Debe contener un servicio llamado por api-rest que reciba 2 números, los sume, y le aplique una suba de un porcentaje que debe ser adquirido de un servicio externo (por ejemplo, si el servicio recibe 5 y 5 como valores, y el porcentaje devuelto por el servicio externo es 10, entonces (5 + 5) + 10% = 11). Se deben tener en cuenta las siguientes consideraciones:
+## # Desarrollar una API REST en Spring Boot utilizando java 11 o superior, con las siguientes funcionalidades: 
+a  Sign up usuarios. 
+b  Login usuarios.
+c  Debe contener un servicio llamado por api-rest que reciba 2 números, los sume, y le aplique una suba de un porcentaje que debe ser adquirido de un servicio externo (por ejemplo, si el servicio recibe 5 y 5 como valores, y el porcentaje devuelto por el servicio externo es 10, entonces (5 + 5) + 10% = 11). Se deben tener en cuenta las siguientes consideraciones:
 El servicio externo puede ser un mock, tiene que devolver el % sumado.
 Dado que ese % varía poco, debe ser consumido cada media hora.
 Si el servicio externo falla, se debe devolver el último valor retornado. Si no hay valor, debe retornar un error la api.
